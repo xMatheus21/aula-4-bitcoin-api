@@ -1,0 +1,9 @@
+.env
+.pytest_cache/
+__pycache__/
+*.pyc
+
+# Local logs and temporary outputs.
+*.log
+tmp/
+temp/
